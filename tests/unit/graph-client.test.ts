@@ -27,7 +27,7 @@ describe("Meta Graph API client", () => {
       return new Response(JSON.stringify({ messages: [{ id: "wamid.SENT" }] }), { status: 200 });
     };
     const client = new GraphClient(config, new HttpClient({ fetchImpl, sleep: async () => undefined }));
-    const result = await client.sendTextMessage({ to: "15551234567", body: "Hello" });
+    const result = await client.sendTextMessage({ to: "15555550199", body: "Hello" });
     expect(result.messageId).toBe("wamid.SENT");
   });
 

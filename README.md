@@ -27,6 +27,42 @@ It does **not** use unofficial WhatsApp Web automation, QR-session hijacking, or
 
 ---
 
+## Legal notice / Aviso legal
+
+**English**
+
+This is an independent open-source project. It is **not affiliated with, endorsed by, or sponsored by** Meta Platforms, Inc. or WhatsApp LLC. WhatsApp, Meta, and related marks belong to their respective owners.
+
+This software uses **only**:
+
+- the official Meta **WhatsApp Business Cloud API**, subject to Meta's Terms of Service and Business Messaging Policy
+- the user's own official exported `.txt` chat files
+
+It does not scrape WhatsApp, reverse-engineer private protocols, or automate unofficial clients.
+
+Drafting is **safety-first**: `WHATSAPP_ALLOW_SEND=false` by default, and sending also requires `confirm: true`.
+
+The design is **local-first** and **GDPR & LGPD friendly**: there is zero telemetry, and the user controls all message data in `WHATSAPP_DATA_DIR`.
+
+**Português**
+
+Este é um projeto open-source independente. **Não é afiliado, endossado nem patrocinado** pela Meta Platforms, Inc. nem pela WhatsApp LLC. WhatsApp, Meta e marcas relacionadas pertencem aos seus respectivos donos.
+
+Este software usa **somente**:
+
+- a **API oficial WhatsApp Business Cloud** da Meta, sujeita aos Termos de Serviço e à Política de Mensagens Comerciais da Meta
+- os arquivos `.txt` oficiais exportados pelo próprio usuário
+
+Não faz scraping do WhatsApp, não faz engenharia reversa de protocolos privados e não automatiza clientes não oficiais.
+
+Os rascunhos seguem o modelo **safety-first**: `WHATSAPP_ALLOW_SEND=false` por padrão, e o envio também exige `confirm: true`.
+
+O desenho é **local-first** e **adequado à GDPR e à LGPD**: não há telemetria, e o usuário controla todos os dados de mensagens em `WHATSAPP_DATA_DIR`.
+
+See also [`SECURITY.md`](SECURITY.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+---
+
 ## What it does / O que faz
 
 **English**
@@ -251,7 +287,7 @@ CI runs the same commands on Node 18, 20, and 22.
 
 ## License
 
-MIT © manansbdb
+MIT © 2026 manansbdb. See [`LICENSE`](LICENSE).
 
 ---
 

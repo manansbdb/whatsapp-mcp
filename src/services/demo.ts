@@ -10,12 +10,12 @@ export function buildDemoDataset(now = new Date()): {
   templates: Template[];
 } {
   const chats: Chat[] = [
-    emptyChat("demo:maria-silva", "Maria Silva", "5511999001001"),
-    emptyChat("demo:acme-parts", "Acme Parts", "5511988002002"),
-    emptyChat("demo:mae", "Mãe", "5511977003003"),
-    emptyChat("demo:joao-urgente", "João Pedido Urgente", "5511966004004"),
-    emptyChat("demo:alex-chen", "Alex Chen", "14155550100"),
-    emptyChat("demo:lucia-familia", "Lucia (família)", "5511955005005"),
+    emptyChat("demo:maria-silva", "Maria Silva", "15555550101"),
+    emptyChat("demo:acme-parts", "Acme Parts", "15555550102"),
+    emptyChat("demo:mae", "Mãe", "15555550103"),
+    emptyChat("demo:joao-urgente", "João Pedido Urgente", "15555550104"),
+    emptyChat("demo:alex-chen", "Alex Chen", "15555550105"),
+    emptyChat("demo:lucia-familia", "Lucia (família)", "15555550106"),
   ];
 
   const messages: Message[] = [

@@ -40,10 +40,10 @@ describe("webhook verification", () => {
           changes: [
             {
               value: {
-                contacts: [{ profile: { name: "Sheena Nelson" }, wa_id: "16505551234" }],
+                contacts: [{ profile: { name: "Sample Contact" }, wa_id: "15555550199" }],
                 messages: [
                   {
-                    from: "16505551234",
+                    from: "15555550199",
                     id: "wamid.TEST",
                     timestamp: "1749416383",
                     type: "text",
@@ -58,6 +58,6 @@ describe("webhook verification", () => {
     });
     expect(extracted.messages).toHaveLength(1);
     expect(extracted.messages[0]?.body).toBe("Does it come in another color?");
-    expect(extracted.chats[0]?.chat_id).toBe("cloud:16505551234");
+    expect(extracted.chats[0]?.chat_id).toBe("cloud:15555550199");
   });
 });

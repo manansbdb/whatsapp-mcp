@@ -10,6 +10,9 @@
     "url": "https://github.com/manansbdb/whatsapp-mcp.git"
   },
   "homepage": "https://github.com/manansbdb/whatsapp-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/manansbdb/whatsapp-mcp/issues"
+  },
   "keywords": [
     "mcp",
     "whatsapp",
@@ -27,7 +30,9 @@
     "dist",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md"
   ],
   "engines": {
     "node": ">=18"

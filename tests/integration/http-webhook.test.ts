@@ -86,10 +86,10 @@ describe("HTTP webhook and health", () => {
             changes: [
               {
                 value: {
-                  contacts: [{ profile: { name: "Ada" }, wa_id: "15551234567" }],
+                  contacts: [{ profile: { name: "Sample Contact" }, wa_id: "15555550199" }],
                   messages: [
                     {
-                      from: "15551234567",
+                      from: "15555550199",
                       id: "wamid.HTTP",
                       timestamp: "1749416383",
                       type: "text",
