@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">whatsapp-mcp-server</title>
+  <desc id="desc">Safety-first WhatsApp inbox triage, search, and human-in-the-loop drafts</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06281c"/>
+      <stop offset="55%" stop-color="#0b3d2e"/>
+      <stop offset="100%" stop-color="#128c7e"/>
+    </linearGradient>
+    <linearGradient id="bubble" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#25d366"/>
+      <stop offset="100%" stop-color="#1da851"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="1120" cy="40" r="120" fill="#25d366" opacity="0.12"/>
+  <circle cx="80" cy="280" r="90" fill="#ffffff" opacity="0.05"/>
+  <g transform="translate(72 78)">
+    <rect x="0" y="18" width="168" height="128" rx="28" fill="url(#bubble)"/>
+    <path d="M42 146 L28 176 L74 146 Z" fill="#1da851"/>
+    <circle cx="52" cy="82" r="10" fill="#06281c"/>
+    <circle cx="84" cy="82" r="10" fill="#06281c"/>
+    <circle cx="116" cy="82" r="10" fill="#06281c"/>
+  </g>
+  <g fill="none" stroke="#d9fbe7" stroke-width="6" opacity="0.9">
+    <rect x="268" y="92" width="86" height="110" rx="12"/>
+    <path d="M286 122 H336"/>
+    <path d="M286 146 H336"/>
+    <path d="M286 170 H320"/>
+  </g>
+  <text x="390" y="128" fill="#f4fff8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700">whatsapp-mcp-server</text>
+  <text x="390" y="178" fill="#d4f5e4" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24">Inbox triage · Full-text search · Safety-first drafts</text>
+  <text x="390" y="216" fill="#b7e4cc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20">Official Cloud API · Offline chat exports · Demo mode · No unofficial automation</text>
+  <g transform="translate(390 244)">
+    <rect width="148" height="32" rx="16" fill="#25d366"/>
+    <text x="74" y="22" text-anchor="middle" fill="#06281c" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">HUMAN REVIEW</text>
+    <rect x="160" width="168" height="32" rx="16" fill="#0f2f24" stroke="#25d366"/>
+    <text x="244" y="22" text-anchor="middle" fill="#d9fbe7" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">SEND LOCKED</text>
+  </g>
+</svg>
