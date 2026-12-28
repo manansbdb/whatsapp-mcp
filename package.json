@@ -1,0 +1,55 @@
+{
+  "name": "whatsapp-mcp-server",
+  "version": "1.0.0",
+  "description": "Safety-first WhatsApp MCP server: official Cloud API, offline chat export import, inbox triage, full-text search, and human-in-the-loop drafts.",
+  "type": "module",
+  "license": "MIT",
+  "author": "manansbdb",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/manansbdb/whatsapp-mcp.git"
+  },
+  "homepage": "https://github.com/manansbdb/whatsapp-mcp#readme",
+  "keywords": [
+    "mcp",
+    "whatsapp",
+    "whatsapp-cloud-api",
+    "model-context-protocol",
+    "inbox-triage",
+    "human-in-the-loop"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "whatsapp-mcp-server": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"import('node:fs').then(fs => fs.chmodSync('dist/index.js', 0o755))\"",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "express": "^4.21.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.7",
+    "tsx": "^4.19.4",
+    "typescript": "^5.7.3",
+    "vitest": "^3.2.4"
+  }
+}
