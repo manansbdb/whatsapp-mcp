@@ -1,3 +1,4 @@
+import "./polyfill.js";
 import express, { type Express, type Request, type Response } from "express";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import type { WhatsAppApp } from "./app.js";

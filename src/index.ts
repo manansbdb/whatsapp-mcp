@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import "./polyfill.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { WhatsAppApp } from "./app.js";
 import { loadConfig } from "./config.js";
