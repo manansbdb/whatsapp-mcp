@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License" /></a>
-  <img src="https://img.shields.io/badge/TypeScript-strict-3178C6.svg" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/MCP-stdio%20%2B%20HTTP-6E56CF.svg" alt="MCP" />
-  <img src="https://img.shields.io/badge/WhatsApp-Cloud%20API%20v21.0-25D366.svg" alt="WhatsApp Cloud API" />
-  <img src="https://img.shields.io/badge/Safety--First-Drafts-0B3D2E.svg" alt="Safety-First Drafts" />
-  <a href=".github/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/manansbdb/whatsapp-mcp/ci.yml?branch=main&label=CI" alt="CI" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License" /></a>
+  <img src="https://img.shields.io/badge/TypeScript-strict-3178C6?style=for-the-badge" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/MCP-stdio%20%2B%20HTTP-6E56CF?style=for-the-badge" alt="MCP" />
+  <img src="https://img.shields.io/badge/WhatsApp-Cloud%20API%20v21.0-25D366?style=for-the-badge" alt="WhatsApp Cloud API" />
+  <img src="https://img.shields.io/badge/Safety--First-Drafts-0B3D2E?style=for-the-badge" alt="Safety-First Drafts" />
+  <a href=".github/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/manansbdb/whatsapp-mcp/ci.yml?branch=main&label=CI&style=for-the-badge" alt="CI" /></a>
 </p>
 
 # whatsapp-mcp-server
