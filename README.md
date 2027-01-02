@@ -87,6 +87,8 @@ See also [`SECURITY.md`](SECURITY.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ```mermaid
 flowchart LR
+  accTitle: whatsapp-mcp architecture
+  accDescr: Demo mode, official exports and the Meta Cloud API feed a local store; search, triage and a draft queue are exposed over stdio and Streamable HTTP, and sending only happens when explicitly allowed and confirmed.
   subgraph Inputs
     Demo["Demo mode<br/>WHATSAPP_DEMO / --demo"]
     Export["Official .txt export"]
@@ -120,6 +122,15 @@ flowchart LR
   Search --> HTTP
   Triage --> HTTP
   Drafts --> HTTP
+
+  classDef input fill:#0ea5e9,stroke:#0369a1,color:#fff
+  classDef core fill:#8b5cf6,stroke:#6d28d9,color:#fff
+  classDef guard fill:#ef4444,stroke:#b91c1c,color:#fff
+  classDef out fill:#22c55e,stroke:#15803d,color:#fff
+  class Demo,Export,Cloud,Hook input
+  class Store,Search,Triage,Drafts core
+  class Safety guard
+  class Stdio,HTTP out
 ```
 
 ---
